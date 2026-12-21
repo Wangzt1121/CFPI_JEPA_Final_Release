@@ -1,0 +1,8 @@
+# Publish Python source and its dependency list. Keep local artifacts out of Git.
+*
+!*/
+!*.py
+!/.gitignore
+!/requirements.txt
+/ccfa-workfiles/
+__pycache__/

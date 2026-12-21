@@ -1,0 +1,12 @@
+# Core Neural Network, Statistical Analysis, Figure Rendering & Document Dependencies
+torch>=2.4.0
+numpy>=1.26.0
+scipy>=1.11.0
+matplotlib>=3.8.0
+h5py>=3.10.0
+pyyaml>=6.0
+python-docx>=1.1.0
+
+# Optional Online Simulator Dependencies (required only for Stage-0 rollout collection or full closed-loop simulator re-evaluation)
+# mani-skill>=3.0.0b15
+# sapien>=3.0.0
