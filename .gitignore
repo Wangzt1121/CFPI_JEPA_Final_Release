@@ -1,8 +1,13 @@
-# Publish Python source and its dependency list. Keep local artifacts out of Git.
+# Publish project source and the designated training data and checkpoints.
 *
 !*/
 !*.py
 !/.gitignore
 !/requirements.txt
+!/.gitattributes
+!/data/*.pt
+!/models/maniskill3/*.pt
+!/models/robotwin/*.pt
+!/models/checkpoints.sha256
 /ccfa-workfiles/
 __pycache__/
